@@ -1,0 +1,8 @@
+.DS_Store
+.idea/
+.vscode/
+output/
+tmp/
+source_clean.md
+Проектирование Агента.md
+Проектирование Агента.pdf
